@@ -9,10 +9,10 @@
   },
   "repository": "https://github.com/EpicGamesExt/BlenderTools",
   "scripts": {
-    "dev-main": "vuepress dev main",
-    "dev-send2ue": "vuepress dev send2ue",
-    "dev-ue2rigify": "vuepress dev ue2rigify",
-    "build": "npm install && rm -f -r dist && vuepress build main && vuepress build send2ue && vuepress build ue2rigify && cp -r ./main/.vuepress/dist ./dist && cp -r ./ue2rigify/.vuepress/dist ./dist/ue2rigify && cp -r ./send2ue/.vuepress/dist ./dist/send2ue"
+    "dev-main": "node init && vuepress dev main",
+    "dev-send2ue": "node init && vuepress dev send2ue",
+    "dev-ue2rigify": "node init && vuepress dev ue2rigify",
+    "build": "node init && npm install && rm -f -r dist && vuepress build main && vuepress build send2ue && vuepress build ue2rigify && cp -r ./main/.vuepress/dist ./dist && cp -r ./ue2rigify/.vuepress/dist ./dist/ue2rigify && cp -r ./send2ue/.vuepress/dist ./dist/send2ue"
   },
   "license": "MIT",
   "dependencies": {

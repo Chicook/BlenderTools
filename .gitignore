@@ -8,3 +8,5 @@
 *.swp
 /venv/*
 release/*
+config.bat
+node_modules
